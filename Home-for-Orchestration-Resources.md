@@ -1,5 +1,3 @@
-Welcome to the orchestration-resources wiki!
-
 heat_template_version: 2018-03-19
 
 description: HOT template for two interconnected VMs with floating ips.
